@@ -1,1 +1,1 @@
-Upload the contents of this ZIP to the web root or GitHub Pages repository. Keep your separate editable portfolio ZIP for future edits. Existing domain settings are unchanged.
+Upload the contents of this ZIP to the web root or GitHub Pages repository. Keep your separate editable portfolio ZIP for future edits. Keep your existing repository CNAME and .git files. GitHub rejects individual files over 100 MB; compress large files before committing. Existing domain settings are unchanged.
