@@ -1,0 +1,1 @@
+Upload the contents of this ZIP to the web root or GitHub Pages repository. Keep your separate editable portfolio ZIP for future edits. Existing domain settings are unchanged.
